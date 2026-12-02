@@ -19,6 +19,7 @@
     "lint:frontend": "npm run lint -w frontend",
     "lint": "npm run lint:backend && npm run lint:database && npm run lint:frontend",
     "db:migrate": "npm run migrate -w backend",
+    "db:migrate:test": "npm run migrate:test -w backend",
     "db:migrate:down": "npm run migrate:down -w backend",
     "db:create": "npm run migrate:create -w backend"
   },
